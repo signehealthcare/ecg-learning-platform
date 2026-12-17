@@ -1,0 +1,22 @@
+The ECG recordings in this folder (JS*.bin) are adapted from:
+
+  Zheng J, Guo H, Chu H. A large scale 12-lead electrocardiogram database for
+  arrhythmia study (version 1.0.0). PhysioNet. 2022. https://doi.org/10.13026/wgex-er52
+
+  Original publication: Zheng J, Chu H, Struppa D, et al. Optimal Multi-Stage
+  Arrhythmia Classification Approach. Sci Rep 10, 2898 (2020).
+  https://doi.org/10.1038/s41598-020-59821-7
+
+  Standard PhysioNet citation: Goldberger AL, Amaral LAN, Glass L, et al.
+  PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource
+  for Complex Physiologic Signals. Circulation 2000;101(23):e215-e220.
+
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/ (full text in LICENSE.txt).
+
+Changes made by WaveMentor: a subset of 384 records was selected and noisy
+recordings were excluded; signals were high-pass filtered at 0.5 Hz (zero-phase)
+to remove baseline wander, resampled from 500 Hz to 250 Hz by averaging sample
+pairs, rounded to 5 microvolts and stored in a compressed delta format (WMC1).
+Diagnosis labels come from the dataset. Questions and explanations are original
+WaveMentor content. The dataset authors do not endorse WaveMentor.

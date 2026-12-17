@@ -1,0 +1,23 @@
+/** Primary literature and guideline references shared across topics. DOIs checked against PubMed, 2026-12-03. */
+export type Ref = { label: string; url?: string };
+
+export const KLIGFIELD_2007: Ref = { label: 'Kligfield P et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the ECG, part I. Circulation 2007;115:1306–24', url: 'https://doi.org/10.1161/CIRCULATIONAHA.106.180200' };
+export const SURAWICZ_2009: Ref = { label: 'Surawicz B et al. AHA/ACCF/HRS recommendations, part III: intraventricular conduction disturbances. Circulation 2009;119:e235–40', url: 'https://doi.org/10.1161/CIRCULATIONAHA.108.191095' };
+export const RAUTAHARJU_2009: Ref = { label: 'Rautaharju PM et al. AHA/ACCF/HRS recommendations, part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241–50', url: 'https://doi.org/10.1161/CIRCULATIONAHA.108.191096' };
+export const HANCOCK_2009: Ref = { label: 'Hancock EW et al. AHA/ACCF/HRS recommendations, part V: ECG changes associated with cardiac chamber hypertrophy. Circulation 2009;119:e251–61', url: 'https://doi.org/10.1161/CIRCULATIONAHA.108.191097' };
+export const WAGNER_2009: Ref = { label: 'Wagner GS et al. AHA/ACCF/HRS recommendations, part VI: acute ischemia/infarction. Circulation 2009;119:e262–70', url: 'https://doi.org/10.1161/CIRCULATIONAHA.108.191098' };
+export const DURRER_1970: Ref = { label: 'Durrer D et al. Total excitation of the isolated human heart. Circulation 1970;41:899–912', url: 'https://doi.org/10.1161/01.cir.41.6.899' };
+export const BATCHVAROV_2007: Ref = { label: 'Batchvarov VN, Malik M, Camm AJ. Incorrect electrode cable connection during electrocardiographic recording. Europace 2007;9:1081–90', url: 'https://doi.org/10.1093/europace/eum198' };
+export const POSTEMA_2014: Ref = { label: 'Postema PG, Wilde AAM. The measurement of the QT interval. Curr Cardiol Rev 2014;10:287–94', url: 'https://doi.org/10.2174/1573403x10666140514103612' };
+export const DREW_2010: Ref = { label: 'Drew BJ et al. Prevention of torsade de pointes in hospital settings: AHA/ACCF scientific statement. Circulation 2010;121:1047–60', url: 'https://doi.org/10.1161/CIRCULATIONAHA.109.192704' };
+export const KUSUMOTO_2018: Ref = { label: 'Kusumoto FM et al. 2018 ACC/AHA/HRS Guideline on the evaluation and management of patients with bradycardia and cardiac conduction delay. Circulation 2019;140:e382–e482', url: 'https://doi.org/10.1161/CIR.0000000000000628' };
+export const BRUGADA_1991: Ref = { label: 'Brugada P et al. A new approach to the differential diagnosis of a regular tachycardia with a wide QRS complex. Circulation 1991;83:1649–59', url: 'https://doi.org/10.1161/01.cir.83.5.1649' };
+export const VERECKEI_2008: Ref = { label: 'Vereckei A et al. New algorithm using only lead aVR for differential diagnosis of wide QRS complex tachycardia. Heart Rhythm 2008;5:89–98', url: 'https://doi.org/10.1016/j.hrthm.2007.09.020' };
+export const SGARBOSSA_1996: Ref = { label: 'Sgarbossa EB et al. ECG diagnosis of evolving acute myocardial infarction in the presence of left bundle-branch block. N Engl J Med 1996;334:481–7', url: 'https://doi.org/10.1056/NEJM199602223340801' };
+export const STRAUSS_2011: Ref = { label: 'Strauss DG, Selvester RH, Wagner GS. Defining left bundle branch block in the era of cardiac resynchronization therapy. Am J Cardiol 2011;107:927–34', url: 'https://doi.org/10.1016/j.amjcard.2010.11.010' };
+export const ZIMETBAUM_2003: Ref = { label: 'Zimetbaum PJ, Josephson ME. Use of the electrocardiogram in acute myocardial infarction. N Engl J Med 2003;348:933–40', url: 'https://doi.org/10.1056/NEJMra022700' };
+export const MATTU_2000: Ref = { label: 'Mattu A, Brady WJ, Robinson DA. Electrocardiographic manifestations of hyperkalemia. Am J Emerg Med 2000;18:721–9', url: 'https://doi.org/10.1053/ajem.2000.7344' };
+export const RHINEHARDT_2002: Ref = { label: "Rhinehardt J et al. Electrocardiographic manifestations of Wellens' syndrome. Am J Emerg Med 2002;20:638–43", url: 'https://doi.org/10.1053/ajem.2002.34800' };
+export const LITTMANN_2016: Ref = { label: 'Littmann L. South African flag sign: a teaching tool for easier ECG recognition of high lateral infarct. Am J Emerg Med 2016;34:107–9', url: 'https://doi.org/10.1016/j.ajem.2015.10.022' };
+export const MEYERS_2021: Ref = { label: 'Meyers HP et al. Comparison of the STEMI vs. NSTEMI and OMI vs. NOMI paradigms of acute MI. J Emerg Med 2021;60:273–84', url: 'https://doi.org/10.1016/j.jemermed.2020.10.026' };
+export const RICCI_2025: Ref = { label: 'Ricci F et al. ECG patterns of occlusion myocardial infarction: a narrative review. Ann Emerg Med 2025;85:330–40', url: 'https://doi.org/10.1016/j.annemergmed.2024.11.019' };

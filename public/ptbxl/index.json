@@ -1,0 +1,182 @@
+[
+ {
+  "id": 3,
+  "code": "NORM",
+  "label": "Normal ECG",
+  "age": 37,
+  "sex": "female",
+  "topic": "intervals",
+  "scp": {
+   "NORM": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 330,
+  "code": "AFIB",
+  "label": "Atrial fibrillation",
+  "age": 61,
+  "sex": "male",
+  "topic": "af",
+  "scp": {
+   "NORM": 50.0,
+   "AFIB": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 23,
+  "code": "AFLT",
+  "label": "Atrial flutter",
+  "age": 56,
+  "sex": "male",
+  "topic": "flutter",
+  "scp": {
+   "AFLT": 100.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 286,
+  "code": "CLBBB",
+  "label": "Left bundle branch block",
+  "age": 81,
+  "sex": "female",
+  "topic": "bbb",
+  "scp": {
+   "CLBBB": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 621,
+  "code": "CRBBB",
+  "label": "Right bundle branch block",
+  "age": 70,
+  "sex": "male",
+  "topic": "bbb",
+  "scp": {
+   "CRBBB": 100.0,
+   "SR": 0.0
+  },
+  "stadium": "Stadium III"
+ },
+ {
+  "id": 41,
+  "code": "LAFB",
+  "label": "Left anterior fascicular block",
+  "age": 42,
+  "sex": "male",
+  "topic": "axis",
+  "scp": {
+   "LAFB": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 218,
+  "code": "1AVB",
+  "label": "First-degree AV block",
+  "age": 60,
+  "sex": "male",
+  "topic": "av-block",
+  "scp": {
+   "NORM": 80.0,
+   "1AVB": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 532,
+  "code": "IMI",
+  "label": "Inferior myocardial infarction",
+  "age": 73,
+  "sex": "female",
+  "topic": "stemi",
+  "scp": {
+   "IMI": 100.0,
+   "SR": 0.0
+  },
+  "stadium": "Stadium I"
+ },
+ {
+  "id": 11944,
+  "code": "ASMI",
+  "label": "Anteroseptal myocardial infarction",
+  "age": 74,
+  "sex": "male",
+  "topic": "stemi",
+  "scp": {
+   "ASMI": 100.0,
+   "SR": 0.0
+  },
+  "stadium": "Stadium I"
+ },
+ {
+  "id": 138,
+  "code": "LVH",
+  "label": "Left ventricular hypertrophy",
+  "age": 74,
+  "sex": "female",
+  "topic": null,
+  "scp": {
+   "LVH": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 2145,
+  "code": "WPW",
+  "label": "Wolff\u2013Parkinson\u2013White pattern",
+  "age": 55,
+  "sex": "female",
+  "topic": null,
+  "scp": {
+   "WPW": 100.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 144,
+  "code": "PACE",
+  "label": "Paced rhythm",
+  "age": 81,
+  "sex": "male",
+  "topic": null,
+  "scp": {
+   "PACE": 100.0
+  },
+  "stadium": ""
+ },
+ {
+  "id": 4827,
+  "code": "3AVB",
+  "label": "Complete heart block with inferior MI",
+  "age": 80,
+  "sex": "male",
+  "topic": "chb",
+  "scp": {
+   "IMI": 100.0,
+   "3AVB": 100.0
+  },
+  "stadium": "Stadium I"
+ },
+ {
+  "id": 320,
+  "code": "LNGQT",
+  "label": "Long QT interval",
+  "age": 79,
+  "sex": "male",
+  "topic": "intervals",
+  "scp": {
+   "LNGQT": 100.0,
+   "SR": 0.0
+  },
+  "stadium": ""
+ }
+]
