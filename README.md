@@ -37,3 +37,5 @@ See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rule
 - `npm run build:reviewer` shows draft units for clinical review. `npm run build:preview` makes the single-folder claude.ai preview (hash routes, base64 assets).
 - Store apps (Capacitor 8, app id `app.wavementor.learn`, placeholder until the domain is chosen): `npm run app:android` / `npm run app:ios` build, sync and open Android Studio / Xcode. Icons and splash come from `assets/` via `npx capacitor-assets generate`.
 - Accounts (Supabase project `wavementor`, Mumbai): `.env.production` holds the public URL and publishable key. Email one-time code sign-in; progress synced to `progress` and merged per item (`src/lib/merge.ts`); reviewer decisions to `review_decisions`; About-page reports to `feedback`. Schema in `supabase/migrations/`. Google sign-in appears when `VITE_GOOGLE_SIGNIN=1` and the Google provider is configured in Supabase.
+
+Hosting: Vercel project `ecg-learning-platform` (team signehealthcares-projects), deploys on every push to `main`; Vercel Authentication protects all its URLs. `VITE_REVIEWER_MODE=1` is set there while all units are in clinical review.
