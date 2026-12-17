@@ -24,6 +24,10 @@ function serviceWorker(): Plugin {
 // Single-file preview (claude.ai artifact): VITE_HASH_ROUTER=1 gives a relative base and hash routes.
 const preview = !!process.env.VITE_HASH_ROUTER
 
+// Vercel preview deployments (any branch except main) are behind Vercel login, so they are the clinical
+// reviewer site and show draft units. The production site shows signed-off units only.
+if (process.env.VERCEL_ENV === 'preview' && !process.env.VITE_REVIEWER_MODE) process.env.VITE_REVIEWER_MODE = '1'
+
 export default defineConfig({
   base: preview ? './' : '/',
   plugins: preview ? [react()] : [react(), serviceWorker()],
